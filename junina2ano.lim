@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<lim version="5.6.3">
+    <config>
+        <idioma>4</idioma>
+        <licencia></licencia>
+        <corfondo>962C3C</corfondo>
+        <corbanda>FFFF59</corbanda>
+        <cornavega>FFFF6A</cornavega>
+        <cormensaxes>000000</cormensaxes>
+        <cortexto>000000</cortexto>
+        <titulo>Festa Junina - Colégio São Bento</titulo>
+        <informe>0</informe>
+        <botonson>0</botonson>
+        <maximizar>0</maximizar>
+        <desordenar>0</desordenar>
+        <correcto son="" modo="1" >Certo</correcto>
+        <incorrecto son="" modo="1" >Tente Novamente</incorrecto>
+    </config>
+    <libro>
+        <paxina id="1" >
+              <tipo>2</tipo>
+              <imaxe posx="0" posy="-4">h.jpg</imaxe>
+              <texto posx="14" posy="334" ancho="365" largo="71"><![CDATA[
+<p align="left">
+<font color="#FFFFFF" face="Arial" size="28"><b>ATIVIDADES SOBRE FESTA JUNINA</b></font></p>
+]]></texto>
+              <ctexto>000000</ctexto>
+              <chtml>1</chtml>
+        </paxina>
+        <paxina id="2" >
+              <tipo>17</tipo>
+              <cabeceira>JOGO DA MEMÓRIA</cabeceira>
+              <parellas>c.jpg</parellas>
+              <parellas>b.jpg</parellas>
+              <parellas>a.jpg</parellas>
+              <parellas>d.jpg</parellas>
+              <parellas>e.jpg</parellas>
+              <parellas>v.jpg</parellas>
+              <cfondo>800000</cfondo>
+              <ctapa>000000</ctapa>
+              <tempo>400</tempo>
+        </paxina>
+        <paxina id="3" >
+              <tipo>18</tipo>
+              <cabeceira>COMPLETE: CAPELINHA DE MELÃO</cabeceira>
+              <modo>3</modo>
+              <completa ant="CAPELINHA" post="MELÃO">DE</completa>
+              <completa ant="É" post="SÃO JOÃO.">DE</completa>
+              <completa ant="É DE" post=",">CRAVO</completa>
+              <completa ant="É DE" post=", É DE MANJERICÃO.">ROSA</completa>
+              <completa ant="SÃO JOÃO ESTÁ" post="NÃO ME OUVE NÃO.">DORMINDO</completa>
+              <completa ant="ACORDAI," post=", ACORDAI JOÃO.">ACORDAI</completa>
+        </paxina>
+        <paxina id="4" >
+              <tipo>7</tipo>
+              <cabeceira>CLASSIFIQUE AS IMAGENS</cabeceira>
+              <caixa1>LETRAS</caixa1>
+              <caixa2>NÚMEROS</caixa2>
+              <mini caixa="1">letraA.jpg</mini>
+              <mini caixa="2">n3.jpeg</mini>
+              <mini caixa="1">letraC.jpg</mini>
+              <mini caixa="2">n8.jpeg</mini>
+              <mini caixa="1">letraF.jpg</mini>
+              <mini caixa="2">n6.jpg</mini>
+              <cfondo>640000</cfondo>
+              <cadro></cadro>
+              <modo></modo>
+        </paxina>
+        <paxina id="5" >
+              <tipo>6</tipo>
+              <cabeceira>CLASSIFIQUE AS PALAVRAS</cabeceira>
+              <nome caixa="1">PIPOCA</nome>
+              <nome caixa="1">QUENTÃO</nome>
+              <nome caixa="1">PINHÃO</nome>
+              <nome caixa="2">FUTEBOL</nome>
+              <nome caixa="2">VOLEI</nome>
+              <nome caixa="2">BASQUETE</nome>
+              <caixa1>TEM NA FESTA JUNINA</caixa1>
+              <caixa2>NÃO TEM NA FESTA JUNINA</caixa2>
+              <modo></modo>
+        </paxina>
+        <paxina id="6" >
+              <tipo>18</tipo>
+              <cabeceira>COMPLETE: CAI CAI BALÃO</cabeceira>
+              <modo>3</modo>
+              <completa ant="CAI" post="BALÃO.">CAI</completa>
+              <completa ant="CAI" post="BALÃO.">CAI</completa>
+              <completa ant="AQUI NA" post="MÃO.">MINHA</completa>
+              <completa ant="NÃO" post="NÃO">CAI</completa>
+              <completa ant="NÃO" post="NÃO">CAI</completa>
+              <completa ant="CAI NA" post="DO SABÃO.">RUA</completa>
+        </paxina>
+        <paxina id="7" >
+              <tipo>24</tipo>
+              <cabeceira>QUAIS PALAVRAS COMEÇAM COM A LETRA P:</cabeceira>
+              <etiqueta imaxe="v.jpg" texto="PIPOCA">1</etiqueta>
+              <etiqueta imaxe="b.jpg" texto="FOGUEIRA">0</etiqueta>
+              <etiqueta imaxe="c.jpg" texto="MILHO">0</etiqueta>
+              <etiqueta imaxe="d.jpg" texto="BALÃO">0</etiqueta>
+              <etiqueta imaxe="X.jpg" texto="QUENTÃO">0</etiqueta>
+              <etiqueta imaxe="Y.jpg" texto="PINHAO">1</etiqueta>
+              <cfondo>83FE8C</cfondo>
+        </paxina>
+        <paxina id="8" >
+              <tipo>24</tipo>
+              <cabeceira>QUAIS PALAVRAS COMEÇAM COM A LETRA B:</cabeceira>
+              <etiqueta imaxe="v.jpg" texto="PIPOCA">0</etiqueta>
+              <etiqueta imaxe="b.jpg" texto="FOGUEIRA">0</etiqueta>
+              <etiqueta imaxe="a.jpg" texto="BANDEIRINHA">1</etiqueta>
+              <etiqueta imaxe="d.jpg" texto="BALÃO">1</etiqueta>
+              <etiqueta imaxe="X.jpg" texto="QUENTÃO">0</etiqueta>
+              <etiqueta imaxe="Y.jpg" texto="PINHAO">0</etiqueta>
+              <cfondo>83FE8C</cfondo>
+        </paxina>
+        <paxina id="9" >
+              <tipo>30</tipo>
+              <cabeceira>COLOQUE A ETIQUETA NO LUGAR CORRETO:</cabeceira>
+              <imaxe posx="0" posy="0">TODOS.jpg</imaxe>
+              <modo>2</modo>
+              <etiqueta posx="91" posy="43">FOGUEIRA</etiqueta>
+              <etiqueta posx="90" posy="166">MILHO</etiqueta>
+              <etiqueta posx="85" posy="291">BALÃO</etiqueta>
+              <etiqueta posx="389" posy="50">PIPOCA</etiqueta>
+              <etiqueta posx="400" posy="170">QUENTÃO</etiqueta>
+              <etiqueta posx="407" posy="306">PINHÃO</etiqueta>
+        </paxina>
+        <paxina id="10" >
+              <tipo>44</tipo>
+              <cabeceira>LEVE AS PALAVRAS AO LUGAR CORRETO:</cabeceira>
+              <cousa nome="BANDEIRINHA" son="">a.jpg</cousa>
+              <cousa nome="PINHÃO" son="">Y.jpg</cousa>
+              <cousa nome="QUENTÃO" son="">X.jpg</cousa>
+        </paxina>
+        <paxina id="11" >
+              <tipo>35</tipo>
+              <cabeceira>COLOQUE AS LETRAS NA ORDEM DO ALFABETO:</cabeceira>
+              <forma>0</forma>
+              <completa>letraC.jpg</completa>
+              <completa>letraD.jpg</completa>
+              <completa>letraE.jpg</completa>
+              <completa>letraF.jpg</completa>
+              <completa>letraG.jpg</completa>
+        </paxina>
+        <paxina id="12" >
+              <tipo>19</tipo>
+              <cabeceira>PALAVRA SECRETA:</cabeceira>
+              <imaxe>a.jpg</imaxe>
+              <texto><![CDATA[DESCUBRA A PALAVRA SECRETA:]]></texto>
+              <resp texto="QWERTYUIOPASDFGHJKLÇZXCVBNM">BANDEIRINHA</resp>
+              <modo>0</modo>
+              <forma>1</forma>
+        </paxina>
+        <paxina id="13" >
+              <tipo>19</tipo>
+              <cabeceira>PALAVRA SECRETA:</cabeceira>
+              <imaxe>c.jpg</imaxe>
+              <texto><![CDATA[DESCUBRA A PALAVRA SECRETA:]]></texto>
+              <resp texto="QWERTYUIOPASDFGHJKLÇZXCVBNM">MILHO</resp>
+              <modo>0</modo>
+              <forma>1</forma>
+        </paxina>
+        <paxina id="14" >
+              <tipo>19</tipo>
+              <cabeceira>PALAVRA SECRETA:</cabeceira>
+              <imaxe>e.jpg</imaxe>
+              <texto><![CDATA[DESCUBRA A PALAVRA SECRETA:]]></texto>
+              <resp texto="QWERTYUIOPASDFGHJKLÇZXCVBNM">PALHAÇO</resp>
+              <modo>0</modo>
+              <forma>1</forma>
+        </paxina>
+        <paxina id="15" >
+              <tipo>19</tipo>
+              <cabeceira>PALAVRA SECRETA:</cabeceira>
+              <imaxe>g.jpg</imaxe>
+              <texto><![CDATA[DESCUBRA A PALAVRA SECRETA:]]></texto>
+              <resp texto="QWERTYUIOPASDFGHJKLÇZXCVBNM">PESCARIA</resp>
+              <modo>0</modo>
+              <forma>1</forma>
+        </paxina>
+        <paxina id="16" >
+              <tipo>35</tipo>
+              <cabeceira>COLOQUE AS LETRAS NA ORDEM DO ALFABETO:</cabeceira>
+              <forma>0</forma>
+              <completa>letraR.jpg</completa>
+              <completa>letraS.jpg</completa>
+              <completa>letraT.jpg</completa>
+              <completa>letraU.jpg</completa>
+              <completa>letraV.jpg</completa>
+        </paxina>
+        <paxina id="17" >
+              <tipo>11</tipo>
+              <cabeceira>DIGITE AS LETRAS QUE SE PEDE:</cabeceira>
+              <modo>1</modo>
+              <cousa nome="F">letraF.jpg</cousa>
+              <cousa nome="E">letraE.jpg</cousa>
+              <cousa nome="S">letraS.jpg</cousa>
+              <cousa nome="T">letraT.jpg</cousa>
+              <cousa nome="A">letraA.jpg</cousa>
+        </paxina>
+        <paxina id="18" >
+              <tipo>45</tipo>
+              <cabeceira>DIGITE AS PALAVRAS NA MESMA ORDEM (MAIÚSCULAS):</cabeceira>
+            <forma>1</forma>
+            <modo>1</modo>
+              <texto son=""><![CDATA[BANDEIRINHA
+PIPOCA
+CARTUCHO
+DOCE
+FOGUEIRA]]></texto>
+        </paxina>
+        <paxina id="19" >
+              <tipo>29</tipo>
+              <texto><![CDATA[FIM]]></texto>
+              <ctexto>000000</ctexto>
+              <modo>0</modo>
+              <forma>86</forma>
+        </paxina>
+    </libro>
+</lim>
